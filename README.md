@@ -1,0 +1,1 @@
+# gold-h1-trading
