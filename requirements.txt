@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+ctrader-open-api
+python-dotenv
+pydantic
