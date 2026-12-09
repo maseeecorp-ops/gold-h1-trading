@@ -1,0 +1,11 @@
+# GOLD H1 Trading System
+
+Trading system for IC Markets cTrader.
+
+Market: GOLD
+Timeframe: H1
+Risk: Medium
+Execution: Manual approval required
+
+The system analyzes market conditions and proposes trades.
+No trade can be executed without user approval.
